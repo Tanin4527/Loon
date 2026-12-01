@@ -206,9 +206,17 @@ _BM_KIND_ORDER = {"DOMAIN-SUFFIX": 0, "DOMAIN": 1, "DOMAIN-KEYWORD": 2, "IP-CIDR
 
 
 def _fetch_text(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "loon-rules-updater/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", "replace")
+    last_err = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "loon-rules-updater/1.0"})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.read().decode("utf-8", "replace")
+        except Exception as exc:  # upstream can be slow/flaky; retry before giving up
+            last_err = exc
+            if attempt < 2:
+                time.sleep(10 * (attempt + 1))
+    raise last_err
 
 
 def _parse_rule_lines(text, kinds):
@@ -311,9 +319,19 @@ def fetch_meta_prefixes():
     prefixes = []
     for asn in META_ASNS:
         url = f"https://stat.ripe.net/data/announced-prefixes/data.json?resource={asn}"
-        req = urllib.request.Request(url, headers={"User-Agent": "loon-rules-updater/1.0"})
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            data = json.load(resp)
+        last_err = None
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "loon-rules-updater/1.0"})
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.load(resp)
+                break
+            except Exception as exc:  # RIPEstat can be slow/flaky; retry before giving up
+                last_err = exc
+                if attempt < 2:
+                    time.sleep(10 * (attempt + 1))
+        else:
+            raise last_err
         prefixes += [p["prefix"] for p in data["data"]["prefixes"]]
     v4 = [ipaddress.ip_network(p) for p in prefixes if ":" not in p]
     v6 = [ipaddress.ip_network(p) for p in prefixes if ":" in p]
