@@ -26,6 +26,20 @@ continues with the other sets — never an empty table):
   * no source readable at all, or the merge produced < 5 entries;
   * the merged count dropped below max(20, 60% of the previous file).
 
+Coverage: the hand-mapped SETS below (curated source combinations),
+plus AUTO discovery over the whole Full/ mirror — every category whose
+name aligns across sources (case/punctuation-insensitive) becomes a
+set, and single-source categories become sets of their own rather than
+being force-merged into a namesake. Conservative by design:
+  * MetaCubeX attribute variants (name@cn / name@!cn / name@ads) are
+    filtered views of a base list, never separate categories — only
+    base lists take part;
+  * a name group containing a "!" form (e.g. geolocation-cn next to
+    geolocation-!cn) mixes a list with its opposite — the whole group
+    is excluded and reported, never merged;
+  * names owned by the hand-maintained core sets (Meta / LinuxDO /
+    Manus) or by a hand-mapped set are never auto-generated.
+
 Run after update_full.py and update_rules.py in the weekly workflow.
 """
 
@@ -158,34 +172,49 @@ def v2fly_index():
     return _v2fly_index
 
 
-def parse_v2fly(name, seen=None):
-    """v2fly dlc file: bare = suffix match, full:/keyword: prefixes,
-    include: resolved recursively. regexp: cannot be expressed, skipped."""
-    if seen is None:
-        seen = set()
-    if name in seen:
-        return set()
-    seen.add(name)
+_v2fly_direct = {}
+
+
+def _v2fly_direct_entries(name):
+    """(entries, include names) of one v2fly file, parsed once."""
+    if name in _v2fly_direct:
+        return _v2fly_direct[name]
     path = v2fly_index().get(name)
-    if path is None:
-        return set()
+    entries, includes = set(), []
+    if path is not None:
+        for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            entry = line.split()[0]  # drop ' @attr' annotations
+            low = entry.lower()
+            if low.startswith("include:"):
+                includes.append(entry[8:])
+            elif low.startswith("full:"):
+                entries.add(("DOMAIN", norm_domain(entry[5:])))
+            elif low.startswith("keyword:"):
+                entries.add(("DOMAIN-KEYWORD", entry[8:].lower()))
+            elif low.startswith("regexp:"):
+                continue
+            else:
+                entries.add(("DOMAIN-SUFFIX", norm_domain(entry)))
+    _v2fly_direct[name] = (entries, includes)
+    return _v2fly_direct[name]
+
+
+def parse_v2fly(name, seen=None):
+    """v2fly dlc file with include: resolved transitively (iterative
+    closure over per-file direct entries — same union as recursion)."""
     out = set()
-    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#"):
+    stack, done = [name], set()
+    while stack:
+        cur = stack.pop()
+        if cur in done:
             continue
-        entry = line.split()[0]  # drop ' @attr' annotations
-        low = entry.lower()
-        if low.startswith("include:"):
-            out |= parse_v2fly(entry[8:], seen)
-        elif low.startswith("full:"):
-            out.add(("DOMAIN", norm_domain(entry[5:])))
-        elif low.startswith("keyword:"):
-            out.add(("DOMAIN-KEYWORD", entry[8:].lower()))
-        elif low.startswith("regexp:"):
-            continue
-        else:
-            out.add(("DOMAIN-SUFFIX", norm_domain(entry)))
+        done.add(cur)
+        entries, includes = _v2fly_direct_entries(cur)
+        out |= entries
+        stack.extend(includes)
     return out
 
 
@@ -210,6 +239,86 @@ def read_list_rel(rel):
     if not p.exists():
         return None
     return parse_classical(p.read_text(encoding="utf-8", errors="replace"))
+
+
+# ------------------------------------------------- auto discovery ---
+
+def _norm_key(s):
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+# Aligned-name keys already covered by the hand-mapped SETS above (the
+# hand map wins: it carries curated extras a name match cannot see,
+# e.g. Epic = epicgames, SpeedtestIntl = speedtest, ESET_China = eset).
+HAND_KEYS = {
+    "youtube", "disney", "hbo", "primevideo", "spotify", "twitch",
+    "appletv", "telegram", "discord", "reddit", "whatsapp", "line",
+    "google", "microsoft", "apple", "github", "steam", "epic",
+    "epicgames", "playstation", "xbox", "nintendo", "twitter",
+    "paypal", "binance", "docker", "netflix", "tiktok", "speedtest",
+    "game", "direct", "proxy", "lan", "eset",
+}
+# Names owned by the hand-maintained core sets (update_rules.py).
+CORE_KEYS = {"meta", "linuxdo", "manus"}
+RESERVED_NAMES = set(SETS) | {"Meta", "LinuxDO", "Manus", "INDEX", "README"}
+
+
+def _display_name(key, fams):
+    if fams.get("bm7"):
+        raw = sorted(fams["bm7"])[0]
+        return re.sub(r"[^A-Za-z0-9_]", "", raw)
+    raw = sorted(fams.get("metax") or fams.get("v2fly") or [key])[0]
+    parts = [w for w in re.split(r"[-_]+", raw) if w]
+    disp = "".join(w[:1].upper() + w[1:] for w in parts)
+    return re.sub(r"[^A-Za-z0-9_]", "", disp)
+
+
+def discover_auto_sets():
+    """Group every Full/ category by aligned name -> {display: spec},
+    plus a report of what was deliberately left out and why."""
+    inv = {}
+    attr_files = 0
+    for p in (FULL / "blackmatrix7" / "Loon").glob("*/*/*.list"):
+        inv.setdefault(_norm_key(p.parent.name), {}).setdefault("bm7", set()).add(p.parent.name)
+    for p in (FULL / "metacubex" / "geosite").glob("*/*.list"):
+        if "@" in p.stem:  # attribute-filtered view, not a category
+            attr_files += 1
+            continue
+        inv.setdefault(_norm_key(p.stem), {}).setdefault("metax", set()).add(p.stem)
+    for p in (FULL / "v2fly").glob("*/*"):
+        if p.is_file():
+            inv.setdefault(_norm_key(p.name), {}).setdefault("v2fly", set()).add(p.name)
+
+    auto, report = {}, {"attr_files": attr_files, "excluded": []}
+    used = set(RESERVED_NAMES)
+    for key in sorted(inv):
+        fams = inv[key]
+        raws = [n for names in fams.values() for n in names]
+        if key in HAND_KEYS:
+            report["excluded"].append((key, "covered by hand-mapped set"))
+            continue
+        if key in CORE_KEYS:
+            report["excluded"].append((key, "owned by core set"))
+            continue
+        if any("!" in n for n in raws):
+            report["excluded"].append((key, "mixes a list with its ! opposite"))
+            continue
+        disp = _display_name(key, fams)
+        if not disp:
+            report["excluded"].append((key, "no usable file name"))
+            continue
+        if disp in used:
+            report["excluded"].append((key, f"display name {disp} already taken"))
+            continue
+        used.add(disp)
+        auto[disp] = {fam: sorted(names) for fam, names in sorted(fams.items())}
+    report["groups"] = len(inv)
+    return auto, report
+
+
+AUTO_SETS, AUTO_REPORT = discover_auto_sets()
+SPECS = dict(SETS)
+SPECS.update(AUTO_SETS)
 
 
 # -------------------------------------------------------------- merge ---
@@ -366,13 +475,24 @@ def build_index(results):
             n = count_existing(LOON_DIR / f"{name}.list")
         rows.append((name, desc, n))
     for name, stats in results.items():
-        if stats is None:  # skipped this run: count the kept file
-            n = count_existing(LOON_DIR / f"{name}.list")
-            srcs = " + ".join(DISPLAY[f] for f in SETS[name])
+        if stats is None:  # skipped this run: list it only if a file
+            # from a previous run actually exists to be served
+            if FORMAT == "clash":
+                yf = CLASH_DIR / f"{name}.yaml"
+                if not yf.exists():
+                    continue
+                n = sum(1 for l in yf.read_text(encoding="utf-8").splitlines()
+                        if l.startswith("  - "))
+            else:
+                if not (LOON_DIR / f"{name}.list").exists():
+                    continue
+                n = count_existing(LOON_DIR / f"{name}.list")
+            srcs = " + ".join(DISPLAY[f] for f in SPECS[name])
         else:
             n = stats["post"]
             srcs = " + ".join(DISPLAY[f] for f in stats["sources"])
         rows.append((name, srcs, n))
+    rows.sort(key=lambda r: r[0].lower())
     if FORMAT == "clash":
         lines = [f"| {nm} | {ds} | {n} | {WORKER}/Clash/{nm}.yaml |"
                  for nm, ds, n in rows]
@@ -398,10 +518,15 @@ def build_index(results):
 
 def main():
     today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
-    print(f"merge_sets {today}: {len(SETS)} sets")
+    print(f"merge_sets {today}: {len(SPECS)} sets "
+          f"({len(SETS)} hand-mapped + {len(AUTO_SETS)} auto-discovered "
+          f"from {AUTO_REPORT['groups']} aligned name groups; "
+          f"{AUTO_REPORT['attr_files']} attribute-variant files ignored)")
+    for key, why in AUTO_REPORT["excluded"]:
+        print(f"EXCLUDE {key}: {why}")
     failed = 0
     results = {}
-    for name, spec in SETS.items():
+    for name, spec in SPECS.items():
         stats, err, _ = build_set(name, spec, today)
         if err:
             failed += 1
@@ -413,9 +538,10 @@ def main():
             print(f"OK   {name}: sources={srcs} pre={stats['pre']} "
                   f"post={stats['post']} changed={stats['changed']}")
     build_index(results)
-    if failed == len(SETS):
+    if failed == len(SPECS):
         print("all sets failed — refusing to exit cleanly")
         return 1
+    print(f"done: {len(SPECS) - failed} ok, {failed} skipped")
     return 0
 
 
