@@ -415,10 +415,35 @@ def single_level(names, root_domain):
     return keep
 
 
+def _previous_linuxdo_names(root_domain):
+    """Names currently listed for root_domain in the checked-in LinuxDO
+    file — fallback when crt.sh is unreachable, so a crt.sh outage
+    reuses last week's names instead of failing the whole run (the
+    DOMAIN-SUFFIX lines cover every subdomain either way)."""
+    names = set()
+    for fname in ("LinuxDO.list", "LinuxDO.yaml"):
+        path = ROOT / fname
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = line.strip().lstrip("- ").strip()
+            if line.startswith("DOMAIN,"):
+                host = line.split(",")[1].strip().lower()
+                if host == root_domain or host.endswith("." + root_domain):
+                    names.add(host)
+        if names:
+            break
+    return names
+
+
 def build_linuxdo_list(today):
     discovered = {}
     for root_domain in LINUXDO_ROOTS:
-        names = fetch_crt_names(root_domain)
+        try:
+            names = fetch_crt_names(root_domain)
+        except SystemExit as exc:
+            names = _previous_linuxdo_names(root_domain)
+            print(f"WARNING: {exc}; reusing {len(names)} names from the current file")
         if len(names) < LINUXDO_MIN_NAMES[root_domain]:
             raise SystemExit(
                 f"Refusing to continue: only {len(names)} names for {root_domain} "
