@@ -452,7 +452,7 @@ def build_set(name, spec, today):
 
 DISPLAY = {"bm7": "blackmatrix7", "metax": "MetaCubeX", "v2fly": "v2fly",
            "lists": "aapls+viewer12"}
-WORKER = "https://tanin-rules.tanin4527.workers.dev"
+WORKER = "https://rule.tanin.cc"
 # The three hand-maintained sets built by update_rules.py: name ->
 # (source description, Loon short link, Clash short link).
 CORE_SETS = {
