@@ -367,7 +367,7 @@
 | Domob | blackmatrix7 | 26 | https://rule.tanin.cc/Loon/Domob.list |
 | Dongchedi | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Dongchedi.list |
 | Doubao | MetaCubeX + v2fly | 33 | https://rule.tanin.cc/Loon/Doubao.list |
-| DouYin | blackmatrix7 + MetaCubeX + v2fly | 78 | https://rule.tanin.cc/Loon/DouYin.list |
+| DouYin | blackmatrix7 + MetaCubeX + v2fly | 79 | https://rule.tanin.cc/Loon/DouYin.list |
 | Douyu | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Douyu.list |
 | Download | blackmatrix7 | 6 | https://rule.tanin.cc/Loon/Download.list |
 | Dropbox | blackmatrix7 + MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Loon/Dropbox.list |
