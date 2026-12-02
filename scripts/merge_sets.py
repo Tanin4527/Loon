@@ -386,6 +386,9 @@ def count_existing(path):
 # (老沫 2026-12-02 定).
 LOCAL_EXTRA = {
     "Direct": {("DOMAIN-SUFFIX", "spaceship.com")},
+    # doupay.com (Douyin Pay) is missing from every upstream DouYin
+    # table (only in the China aggregate lists); keep it in the set.
+    "DouYin": {("DOMAIN-SUFFIX", "doupay.com")},
 }
 
 
