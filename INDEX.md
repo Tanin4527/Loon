@@ -61,7 +61,6 @@
 | Amazon | blackmatrix7 + MetaCubeX + v2fly | 258 | https://rule.tanin.cc/Loon/Amazon.list |
 | AmazonCN | blackmatrix7 | 47 | https://rule.tanin.cc/Loon/AmazonCN.list |
 | AmazonIP | blackmatrix7 | 1521 | https://rule.tanin.cc/Loon/AmazonIP.list |
-| AmazonPrimeVideo | blackmatrix7 | 25 | https://rule.tanin.cc/Loon/AmazonPrimeVideo.list |
 | Amc | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Amc.list |
 | AMD | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/AMD.list |
 | AMP | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/AMP.list |
@@ -763,7 +762,7 @@
 | Polyu | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Polyu.list |
 | Pornhub | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Pornhub.list |
 | PPTV | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/PPTV.list |
-| PrimeVideo | blackmatrix7 + MetaCubeX + v2fly | 31 | https://rule.tanin.cc/Loon/PrimeVideo.list |
+| PrimeVideo | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/PrimeVideo.list |
 | Privacy | blackmatrix7 | 20 | https://rule.tanin.cc/Loon/Privacy.list |
 | Private | MetaCubeX + v2fly | 132 | https://rule.tanin.cc/Loon/Private.list |
 | PrivateTracker | blackmatrix7 | 248 | https://rule.tanin.cc/Loon/PrivateTracker.list |

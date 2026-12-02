@@ -69,7 +69,7 @@ SETS = {
     "YouTube":       {"bm7": ["YouTube"], "metax": ["youtube"], "v2fly": ["youtube"]},
     "Disney":        {"bm7": ["Disney"], "metax": ["disney"], "v2fly": ["disney"]},
     "HBO":           {"bm7": ["HBO"], "metax": ["hbo"], "v2fly": ["hbo"]},
-    "PrimeVideo":    {"bm7": ["PrimeVideo"], "metax": ["primevideo"], "v2fly": ["primevideo"]},
+    "PrimeVideo":    {"bm7": ["PrimeVideo", "AmazonPrimeVideo"], "metax": ["primevideo"], "v2fly": ["primevideo"]},
     "Spotify":       {"bm7": ["Spotify"], "metax": ["spotify"], "v2fly": ["spotify"]},
     "Twitch":        {"bm7": ["Twitch"], "metax": ["twitch"], "v2fly": ["twitch"]},
     "AppleTV":       {"bm7": ["AppleTV"]},
@@ -253,6 +253,7 @@ def _norm_key(s):
 HAND_KEYS = {
     "youtube", "disney", "hbo", "primevideo", "spotify", "twitch",
     "appletv", "telegram", "discord", "reddit", "whatsapp", "line",
+    "amazonprimevideo",
     "google", "microsoft", "apple", "github", "steam", "epic",
     "epicgames", "playstation", "xbox", "nintendo", "twitter",
     "paypal", "binance", "docker", "netflix", "tiktok", "speedtest",
