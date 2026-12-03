@@ -310,7 +310,7 @@
 | Clubhouse | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Clubhouse.list |
 | ClubhouseIP | blackmatrix7 | 88 | https://rule.tanin.cc/Loon/ClubhouseIP.list |
 | CMB | blackmatrix7 + MetaCubeX + v2fly | 39 | https://rule.tanin.cc/Loon/CMB.list |
-| CN | v2fly | 6704 | https://rule.tanin.cc/Loon/CN.list |
+| CN | v2fly | 6703 | https://rule.tanin.cc/Loon/CN.list |
 | Cnblogs | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Cnblogs.list |
 | Cnet | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Cnet.list |
 | CNKI | blackmatrix7 + MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/CNKI.list |
