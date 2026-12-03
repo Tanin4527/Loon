@@ -60,7 +60,7 @@ CLASH_DIR = ROOT
 KEEP_KINDS = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
               "IP-CIDR", "IP-CIDR6", "IP-ASN"}
 KIND_ORDER = ["DOMAIN-SUFFIX", "DOMAIN", "DOMAIN-KEYWORD",
-              "IP-CIDR", "IP-CIDR6", "IP-ASN"]
+              "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"]
 
 # Per-set source map. bm7 = blackmatrix7 category names (Loon side),
 # metax = MetaCubeX geosite names, v2fly = domain-list-community names,
@@ -264,7 +264,12 @@ CORE_KEYS = {"meta", "linuxdo", "manus"}
 RESERVED_NAMES = set(SETS) | {"Meta", "LinuxDO", "Manus", "INDEX", "README"}
 
 
+NAME_OVERRIDES = {"cn": "CN"}
+
+
 def _display_name(key, fams):
+    if key in NAME_OVERRIDES:
+        return NAME_OVERRIDES[key]
     if fams.get("bm7"):
         raw = sorted(fams["bm7"])[0]
         return re.sub(r"[^A-Za-z0-9_]", "", raw)
@@ -389,6 +394,10 @@ LOCAL_EXTRA = {
     # doupay.com (Douyin Pay) is missing from every upstream DouYin
     # table (only in the China aggregate lists); keep it in the set.
     "DouYin": {("DOMAIN-SUFFIX", "doupay.com")},
+    # kelee-style catch: the CN set ends with a GEOIP,CN line so bare-IP
+    # domestic traffic is caught inside the set (policy comes from the
+    # referencing remote-rule line, DIRECT).
+    "CN": {("GEOIP", "CN")},
 }
 
 
