@@ -394,10 +394,6 @@ LOCAL_EXTRA = {
     # doupay.com (Douyin Pay) is missing from every upstream DouYin
     # table (only in the China aggregate lists); keep it in the set.
     "DouYin": {("DOMAIN-SUFFIX", "doupay.com")},
-    # kelee-style catch: the CN set ends with a GEOIP,CN line so bare-IP
-    # domestic traffic is caught inside the set (policy comes from the
-    # referencing remote-rule line, DIRECT).
-    "CN": {("GEOIP", "CN")},
 }
 
 
