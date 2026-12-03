@@ -444,6 +444,7 @@
 | Gettyimages | blackmatrix7 + MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Loon/Gettyimages.list |
 | Getui | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Getui.list |
 | Gfw | MetaCubeX | 4465 | https://rule.tanin.cc/Loon/Gfw.list |
+| GiffgaffWiFiCalling | 自维护 (O2 ePDG, 静态) | 6 | https://rule.tanin.cc/Loon/GiffgaffWiFiCalling.list |
 | Gigabyte | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Gigabyte.list |
 | Gismeteo | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Gismeteo.list |
 | GitHub | blackmatrix7 + MetaCubeX + v2fly | 65 | https://rule.tanin.cc/Loon/GitHub.list |

@@ -1,0 +1,29 @@
+# =========================================================================
+# Rule Name: Giffgaff WiFi Calling (VoWiFi)
+# Author: Tanin4527
+# Target App: Loon / Surge / Quantumult X compatible (ruleset, no policy)
+# Purpose: Giffgaff WiFi Calling 开启与 IMS 注册分流。本文件不带策略,
+#          由引用方指定 policy (须为英国节点/策略组, 且节点真支持
+#          UDP 转发并放行 UDP 500 / 4500)。
+#          Giffgaff 走 O2 网络: MCC 234 / MNC 010, ePDG 域名如下。
+#          UDP 500/4500 的端口兜底规则 (GEOIP,GB + DST-PORT) 不能写进
+#          远程清单, 需在客户端配置的本地规则里另加。
+# Usage (Loon):
+#   [Remote Rule]
+#   https://rule.tanin.cc/Loon/GiffgaffWiFiCalling.list, policy=<英国策略组>, tag=GiffgaffWiFiCalling, enabled=true
+# Version: 2026-12-04 (manual, static)
+# =========================================================================
+
+# === iPhone 地区检测 (让 iOS 认为人在英国; 安卓无害) ===
+DOMAIN,gspe1-ssl.ls.apple.com
+
+# === Giffgaff / O2 ePDG 入口 ===
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,epdg.epc.geo.mnc010.mcc234.pub.3gppnetwork.org
+
+# === Giffgaff 官网 (账号/查余额同走英国) ===
+DOMAIN-SUFFIX,giffgaff.com
+DOMAIN-SUFFIX,giffgaff.design
+
+# === O2 英国 ePDG 所在 IP 段 ===
+IP-CIDR,87.194.0.0/16

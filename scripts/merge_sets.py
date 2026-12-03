@@ -463,6 +463,7 @@ CORE_SETS = {
     "Meta": "自维护 + RIPEstat + aapls + blackmatrix7",
     "LinuxDO": "自维护 + crt.sh",
     "Manus": "自维护 + viewer12",
+    "GiffgaffWiFiCalling": "自维护 (O2 ePDG, 静态)",
 }
 
 
