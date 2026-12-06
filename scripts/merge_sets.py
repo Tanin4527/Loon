@@ -482,6 +482,8 @@ CORE_SETS = {
     "LinuxDO": "自维护 + crt.sh",
     "Manus": "自维护 + viewer12",
     "GiffgaffWiFiCalling": "自维护 (O2 ePDG, 静态)",
+    "LAN_SPLITTER": "自维护 (内网保留段, 静态)",
+    "REGION_SPLITTER": "自维护 (GEOIP,CN 收口, 静态)",
 }
 
 

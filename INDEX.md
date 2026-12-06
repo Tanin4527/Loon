@@ -602,6 +602,7 @@
 | Kurogames | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Kurogames.list |
 | Kyodonews | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Kyodonews.list |
 | LAN | blackmatrix7 + MetaCubeX | 152 | https://rule.tanin.cc/Loon/LAN.list |
+| LAN_SPLITTER | 自维护 (内网保留段, 静态) | 9 | https://rule.tanin.cc/Loon/LAN_SPLITTER.list |
 | Landian | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Landian.list |
 | Lanzou | MetaCubeX + v2fly | 28 | https://rule.tanin.cc/Loon/Lanzou.list |
 | LanZouYun | blackmatrix7 | 36 | https://rule.tanin.cc/Loon/LanZouYun.list |
@@ -797,6 +798,7 @@
 | Reddit | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Loon/Reddit.list |
 | Redotpay | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Redotpay.list |
 | Redtube | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Redtube.list |
+| REGION_SPLITTER | 自维护 (GEOIP,CN 收口, 静态) | 1 | https://rule.tanin.cc/Loon/REGION_SPLITTER.list |
 | Remnawave | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Remnawave.list |
 | Rferl | MetaCubeX + v2fly | 30 | https://rule.tanin.cc/Loon/Rferl.list |
 | Riot | blackmatrix7 + MetaCubeX + v2fly | 55 | https://rule.tanin.cc/Loon/Riot.list |
