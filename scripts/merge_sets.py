@@ -519,15 +519,15 @@ def build_index(results):
         rows.append((name, srcs, n))
     rows.sort(key=lambda r: r[0].lower())
     if FORMAT == "clash":
-        lines = [f"| {nm} | {ds} | {n} | {WORKER}/Clash/{nm}.yaml |"
+        lines = [f"| {nm} | {ds} | {n} | {WORKER}/Clash/{nm}.lsr |"
                  for nm, ds, n in rows]
-        head = ("| 软件 | 综合来源 | 合并后条目 | Clash（.yaml） |\n"
+        head = ("| 软件 | 综合来源 | 合并后条目 | Clash（.lsr） |\n"
                 "| --- | --- | ---: | --- |")
         title = "Clash 综合版清单（mihomo rule-provider）"
     else:
-        lines = [f"| {nm} | {ds} | {n} | {WORKER}/Loon/{nm}.list |"
+        lines = [f"| {nm} | {ds} | {n} | {WORKER}/Loon/{nm}.lsr |"
                  for nm, ds, n in rows]
-        head = ("| 软件 | 综合来源 | 合并后条目 | Loon（.list） |\n"
+        head = ("| 软件 | 综合来源 | 合并后条目 | Loon（.lsr） |\n"
                 "| --- | --- | ---: | --- |")
         title = "Loon 综合版清单"
     text = (
