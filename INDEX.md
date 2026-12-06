@@ -28,9 +28,9 @@
 | Aamgame | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Aamgame.list |
 | ABC | blackmatrix7 + MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/ABC.list |
 | Abema | blackmatrix7 + MetaCubeX + v2fly | 21 | https://rule.tanin.cc/Loon/Abema.list |
-| AbemaTV | blackmatrix7 | 23 | https://rule.tanin.cc/Loon/AbemaTV.list |
+| AbemaTV | blackmatrix7 | 24 | https://rule.tanin.cc/Loon/AbemaTV.list |
 | Acer | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Acer.list |
-| AcFun | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/AcFun.list |
+| AcFun | blackmatrix7 + MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/AcFun.list |
 | Activision | MetaCubeX + v2fly | 21 | https://rule.tanin.cc/Loon/Activision.list |
 | ActivisionBlizzard | MetaCubeX + v2fly | 52 | https://rule.tanin.cc/Loon/ActivisionBlizzard.list |
 | Adguard | MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/Adguard.list |
@@ -58,7 +58,7 @@
 | ALJazeera | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/ALJazeera.list |
 | Alphabet | MetaCubeX + v2fly | 858 | https://rule.tanin.cc/Loon/Alphabet.list |
 | Amap | MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Amap.list |
-| Amazon | blackmatrix7 + MetaCubeX + v2fly | 258 | https://rule.tanin.cc/Loon/Amazon.list |
+| Amazon | blackmatrix7 + MetaCubeX + v2fly | 260 | https://rule.tanin.cc/Loon/Amazon.list |
 | AmazonCN | blackmatrix7 | 47 | https://rule.tanin.cc/Loon/AmazonCN.list |
 | AmazonIP | blackmatrix7 | 1521 | https://rule.tanin.cc/Loon/AmazonIP.list |
 | Amc | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Amc.list |
@@ -73,7 +73,7 @@
 | Anthropic | blackmatrix7 + MetaCubeX + v2fly | 21 | https://rule.tanin.cc/Loon/Anthropic.list |
 | AnTianKeJi | blackmatrix7 | 11 | https://rule.tanin.cc/Loon/AnTianKeJi.list |
 | Apkpure | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Apkpure.list |
-| Apple | blackmatrix7 + MetaCubeX + v2fly | 1446 | https://rule.tanin.cc/Loon/Apple.list |
+| Apple | blackmatrix7 + MetaCubeX + v2fly | 1469 | https://rule.tanin.cc/Loon/Apple.list |
 | AppleCn | MetaCubeX | 165 | https://rule.tanin.cc/Loon/AppleCn.list |
 | AppleDaily | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/AppleDaily.list |
 | AppleDev | blackmatrix7 + MetaCubeX + v2fly | 40 | https://rule.tanin.cc/Loon/AppleDev.list |
@@ -81,10 +81,10 @@
 | AppleHardware | blackmatrix7 | 226 | https://rule.tanin.cc/Loon/AppleHardware.list |
 | AppleIntelligence | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/AppleIntelligence.list |
 | AppleMedia | blackmatrix7 | 52 | https://rule.tanin.cc/Loon/AppleMedia.list |
-| AppleMusic | blackmatrix7 + MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/AppleMusic.list |
+| AppleMusic | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/AppleMusic.list |
 | ApplePki | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/ApplePki.list |
-| AppleProxy | blackmatrix7 | 39 | https://rule.tanin.cc/Loon/AppleProxy.list |
-| AppleTV | blackmatrix7 | 7 | https://rule.tanin.cc/Loon/AppleTV.list |
+| AppleProxy | blackmatrix7 | 44 | https://rule.tanin.cc/Loon/AppleProxy.list |
+| AppleTV | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/AppleTV.list |
 | AppleTvplus | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/AppleTvplus.list |
 | AppleUpdate | MetaCubeX + v2fly | 21 | https://rule.tanin.cc/Loon/AppleUpdate.list |
 | Archive | MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/Archive.list |
@@ -103,7 +103,7 @@
 | Aws | MetaCubeX + v2fly | 77 | https://rule.tanin.cc/Loon/Aws.list |
 | AwsCn | MetaCubeX + v2fly | 26 | https://rule.tanin.cc/Loon/AwsCn.list |
 | Azure | MetaCubeX + v2fly | 151 | https://rule.tanin.cc/Loon/Azure.list |
-| Bahamut | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Bahamut.list |
+| Bahamut | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Bahamut.list |
 | Baidu | blackmatrix7 + MetaCubeX + v2fly | 273 | https://rule.tanin.cc/Loon/Baidu.list |
 | BaiDuTieBa | blackmatrix7 | 32 | https://rule.tanin.cc/Loon/BaiDuTieBa.list |
 | BaiFenDian | blackmatrix7 | 10 | https://rule.tanin.cc/Loon/BaiFenDian.list |
@@ -113,7 +113,7 @@
 | BaoFengYingYin | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/BaoFengYingYin.list |
 | BardAI | blackmatrix7 | 10 | https://rule.tanin.cc/Loon/BardAI.list |
 | Battle | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/Battle.list |
-| BBC | blackmatrix7 + MetaCubeX + v2fly | 36 | https://rule.tanin.cc/Loon/BBC.list |
+| BBC | blackmatrix7 + MetaCubeX + v2fly | 37 | https://rule.tanin.cc/Loon/BBC.list |
 | Beats | blackmatrix7 + MetaCubeX + v2fly | 716 | https://rule.tanin.cc/Loon/Beats.list |
 | Beget | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/Beget.list |
 | Beisen | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Beisen.list |
@@ -121,7 +121,7 @@
 | BesTV | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/BesTV.list |
 | Bethesda | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Bethesda.list |
 | BianFeng | blackmatrix7 | 100 | https://rule.tanin.cc/Loon/BianFeng.list |
-| BiliBili | blackmatrix7 + MetaCubeX + v2fly | 128 | https://rule.tanin.cc/Loon/BiliBili.list |
+| BiliBili | blackmatrix7 + MetaCubeX + v2fly | 132 | https://rule.tanin.cc/Loon/BiliBili.list |
 | BilibiliCdn | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/BilibiliCdn.list |
 | BilibiliGame | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/BilibiliGame.list |
 | Biliintl | MetaCubeX | 11 | https://rule.tanin.cc/Loon/Biliintl.list |
@@ -151,7 +151,7 @@
 | Bushiroad | MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/Bushiroad.list |
 | Buypass | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Buypass.list |
 | Bybit | MetaCubeX + v2fly | 16 | https://rule.tanin.cc/Loon/Bybit.list |
-| ByteDance | blackmatrix7 + MetaCubeX + v2fly | 1042 | https://rule.tanin.cc/Loon/ByteDance.list |
+| ByteDance | blackmatrix7 + MetaCubeX + v2fly | 1043 | https://rule.tanin.cc/Loon/ByteDance.list |
 | CableTV | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/CableTV.list |
 | CaiNiao | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/CaiNiao.list |
 | CaiXinChuanMei | blackmatrix7 | 24 | https://rule.tanin.cc/Loon/CaiXinChuanMei.list |
@@ -269,7 +269,7 @@
 | CategoryVpnservices | MetaCubeX + v2fly | 69 | https://rule.tanin.cc/Loon/CategoryVpnservices.list |
 | CategoryWebArchive | MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/CategoryWebArchive.list |
 | CategoryWikiCn | MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Loon/CategoryWikiCn.list |
-| CBS | blackmatrix7 + MetaCubeX + v2fly | 35 | https://rule.tanin.cc/Loon/CBS.list |
+| CBS | blackmatrix7 + MetaCubeX + v2fly | 36 | https://rule.tanin.cc/Loon/CBS.list |
 | CCB | blackmatrix7 + MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/CCB.list |
 | CCTV | blackmatrix7 + MetaCubeX + v2fly | 46 | https://rule.tanin.cc/Loon/CCTV.list |
 | Cdprojekt | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Cdprojekt.list |
@@ -279,21 +279,21 @@
 | Chaoxing | MetaCubeX + v2fly | 35 | https://rule.tanin.cc/Loon/Chaoxing.list |
 | Chatwhores | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Chatwhores.list |
 | Cheetahmobile | MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Cheetahmobile.list |
-| China | blackmatrix7 | 26 | https://rule.tanin.cc/Loon/China.list |
+| China | blackmatrix7 | 57 | https://rule.tanin.cc/Loon/China.list |
 | ChinaASN | blackmatrix7 | 1009 | https://rule.tanin.cc/Loon/ChinaASN.list |
 | Chinabroadnet | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Chinabroadnet.list |
 | ChinaIPs | blackmatrix7 | 11775 | https://rule.tanin.cc/Loon/ChinaIPs.list |
 | ChinaIPsBGP | blackmatrix7 | 3916 | https://rule.tanin.cc/Loon/ChinaIPsBGP.list |
-| ChinaMax | blackmatrix7 | 12621 | https://rule.tanin.cc/Loon/ChinaMax.list |
-| ChinaMaxNoIP | blackmatrix7 | 60 | https://rule.tanin.cc/Loon/ChinaMaxNoIP.list |
-| ChinaMaxNoMedia | blackmatrix7 | 12615 | https://rule.tanin.cc/Loon/ChinaMaxNoMedia.list |
-| ChinaMedia | blackmatrix7 | 405 | https://rule.tanin.cc/Loon/ChinaMedia.list |
+| ChinaMax | blackmatrix7 | 12686 | https://rule.tanin.cc/Loon/ChinaMax.list |
+| ChinaMaxNoIP | blackmatrix7 | 125 | https://rule.tanin.cc/Loon/ChinaMaxNoIP.list |
+| ChinaMaxNoMedia | blackmatrix7 | 12680 | https://rule.tanin.cc/Loon/ChinaMaxNoMedia.list |
+| ChinaMedia | blackmatrix7 | 440 | https://rule.tanin.cc/Loon/ChinaMedia.list |
 | ChinaMobile | blackmatrix7 + MetaCubeX + v2fly | 54 | https://rule.tanin.cc/Loon/ChinaMobile.list |
 | ChinaNews | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/ChinaNews.list |
-| ChinaNoMedia | blackmatrix7 | 26 | https://rule.tanin.cc/Loon/ChinaNoMedia.list |
+| ChinaNoMedia | blackmatrix7 | 57 | https://rule.tanin.cc/Loon/ChinaNoMedia.list |
 | Chinapost | MetaCubeX + v2fly | 20 | https://rule.tanin.cc/Loon/Chinapost.list |
 | ChinaTelecom | blackmatrix7 + MetaCubeX + v2fly | 93 | https://rule.tanin.cc/Loon/ChinaTelecom.list |
-| ChinaTest | blackmatrix7 | 75 | https://rule.tanin.cc/Loon/ChinaTest.list |
+| ChinaTest | blackmatrix7 | 106 | https://rule.tanin.cc/Loon/ChinaTest.list |
 | Chinatower | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Chinatower.list |
 | ChinaUnicom | blackmatrix7 + MetaCubeX + v2fly | 48 | https://rule.tanin.cc/Loon/ChinaUnicom.list |
 | CHT | blackmatrix7 | 7 | https://rule.tanin.cc/Loon/CHT.list |
@@ -337,7 +337,7 @@
 | Dailymotion | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Dailymotion.list |
 | DaMai | blackmatrix7 | 11 | https://rule.tanin.cc/Loon/DaMai.list |
 | DanDanZan | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/DanDanZan.list |
-| DAZN | blackmatrix7 + MetaCubeX + v2fly | 21 | https://rule.tanin.cc/Loon/DAZN.list |
+| DAZN | blackmatrix7 + MetaCubeX + v2fly | 22 | https://rule.tanin.cc/Loon/DAZN.list |
 | Ddmaicai | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Ddmaicai.list |
 | Dedao | blackmatrix7 + MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Dedao.list |
 | Deepin | blackmatrix7 + MetaCubeX + v2fly | 16 | https://rule.tanin.cc/Loon/Deepin.list |
@@ -354,10 +354,10 @@
 | Dingdatech | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Dingdatech.list |
 | DingTalk | blackmatrix7 + MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/DingTalk.list |
 | DingXiangYuan | blackmatrix7 | 16 | https://rule.tanin.cc/Loon/DingXiangYuan.list |
-| Direct | blackmatrix7 + MetaCubeX | 5663 | https://rule.tanin.cc/Loon/Direct.list |
+| Direct | blackmatrix7 + MetaCubeX | 5664 | https://rule.tanin.cc/Loon/Direct.list |
 | Discord | blackmatrix7 + MetaCubeX + v2fly | 29 | https://rule.tanin.cc/Loon/Discord.list |
-| DiscoveryPlus | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Loon/DiscoveryPlus.list |
-| Disney | blackmatrix7 + MetaCubeX + v2fly | 234 | https://rule.tanin.cc/Loon/Disney.list |
+| DiscoveryPlus | blackmatrix7 + MetaCubeX + v2fly | 17 | https://rule.tanin.cc/Loon/DiscoveryPlus.list |
+| Disney | blackmatrix7 + MetaCubeX + v2fly | 235 | https://rule.tanin.cc/Loon/Disney.list |
 | Dji | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Dji.list |
 | Dlsite | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Dlsite.list |
 | DMM | blackmatrix7 + MetaCubeX + v2fly | 31 | https://rule.tanin.cc/Loon/DMM.list |
@@ -389,7 +389,7 @@
 | Elsevier | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/Elsevier.list |
 | Embl | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Embl.list |
 | Emby | blackmatrix7 | 51 | https://rule.tanin.cc/Loon/Emby.list |
-| EncoreTVB | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/EncoreTVB.list |
+| EncoreTVB | blackmatrix7 | 6 | https://rule.tanin.cc/Loon/EncoreTVB.list |
 | Enfa | MetaCubeX + v2fly | 31 | https://rule.tanin.cc/Loon/Enfa.list |
 | Entrust | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Entrust.list |
 | Envybox | MetaCubeX + v2fly | 21 | https://rule.tanin.cc/Loon/Envybox.list |
@@ -424,7 +424,7 @@
 | Fluxer | MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Fluxer.list |
 | Focuschina | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Focuschina.list |
 | Forza | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Forza.list |
-| Fox | blackmatrix7 + MetaCubeX + v2fly | 260 | https://rule.tanin.cc/Loon/Fox.list |
+| Fox | blackmatrix7 + MetaCubeX + v2fly | 261 | https://rule.tanin.cc/Loon/Fox.list |
 | FOXPlus | blackmatrix7 | 7 | https://rule.tanin.cc/Loon/FOXPlus.list |
 | Fqnovel | MetaCubeX + v2fly | 39 | https://rule.tanin.cc/Loon/Fqnovel.list |
 | Framer | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Framer.list |
@@ -450,8 +450,8 @@
 | GitHub | blackmatrix7 + MetaCubeX + v2fly | 65 | https://rule.tanin.cc/Loon/GitHub.list |
 | GithubCopilot | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/GithubCopilot.list |
 | GitLab | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/GitLab.list |
-| Global | blackmatrix7 | 155 | https://rule.tanin.cc/Loon/Global.list |
-| GlobalMedia | blackmatrix7 | 951 | https://rule.tanin.cc/Loon/GlobalMedia.list |
+| Global | blackmatrix7 | 201 | https://rule.tanin.cc/Loon/Global.list |
+| GlobalMedia | blackmatrix7 | 1020 | https://rule.tanin.cc/Loon/GlobalMedia.list |
 | GlobalScholar | blackmatrix7 | 230 | https://rule.tanin.cc/Loon/GlobalScholar.list |
 | GlobalSign | blackmatrix7 + MetaCubeX + v2fly | 20 | https://rule.tanin.cc/Loon/GlobalSign.list |
 | Globo | MetaCubeX + v2fly | 40 | https://rule.tanin.cc/Loon/Globo.list |
@@ -459,10 +459,10 @@
 | Godaddy | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Godaddy.list |
 | Gog | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Gog.list |
 | Golang | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Golang.list |
-| Google | blackmatrix7 + MetaCubeX + v2fly | 890 | https://rule.tanin.cc/Loon/Google.list |
+| Google | blackmatrix7 + MetaCubeX + v2fly | 893 | https://rule.tanin.cc/Loon/Google.list |
 | GoogleCn | MetaCubeX | 112 | https://rule.tanin.cc/Loon/GoogleCn.list |
 | GoogleDeepmind | MetaCubeX + v2fly | 50 | https://rule.tanin.cc/Loon/GoogleDeepmind.list |
-| GoogleDrive | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/GoogleDrive.list |
+| GoogleDrive | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/GoogleDrive.list |
 | GoogleEarth | blackmatrix7 | 16 | https://rule.tanin.cc/Loon/GoogleEarth.list |
 | GoogleFCM | blackmatrix7 + MetaCubeX + v2fly | 41 | https://rule.tanin.cc/Loon/GoogleFCM.list |
 | GoogleGemini | MetaCubeX + v2fly | 50 | https://rule.tanin.cc/Loon/GoogleGemini.list |
@@ -487,10 +487,10 @@
 | HanYi | blackmatrix7 + MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/HanYi.list |
 | Harpercollins | MetaCubeX + v2fly | 20 | https://rule.tanin.cc/Loon/Harpercollins.list |
 | HashiCorp | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/HashiCorp.list |
-| HBO | blackmatrix7 + MetaCubeX + v2fly | 89 | https://rule.tanin.cc/Loon/HBO.list |
-| HBOAsia | blackmatrix7 | 19 | https://rule.tanin.cc/Loon/HBOAsia.list |
+| HBO | blackmatrix7 + MetaCubeX + v2fly | 91 | https://rule.tanin.cc/Loon/HBO.list |
+| HBOAsia | blackmatrix7 | 20 | https://rule.tanin.cc/Loon/HBOAsia.list |
 | HBOHK | blackmatrix7 | 24 | https://rule.tanin.cc/Loon/HBOHK.list |
-| HBOUSA | blackmatrix7 | 10 | https://rule.tanin.cc/Loon/HBOUSA.list |
+| HBOUSA | blackmatrix7 | 11 | https://rule.tanin.cc/Loon/HBOUSA.list |
 | Hdrezka | MetaCubeX + v2fly | 16 | https://rule.tanin.cc/Loon/Hdrezka.list |
 | Headhunter | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Headhunter.list |
 | HeMa | blackmatrix7 | 12 | https://rule.tanin.cc/Loon/HeMa.list |
@@ -501,7 +501,7 @@
 | Hetzner | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/Hetzner.list |
 | Hijacking | blackmatrix7 | 228 | https://rule.tanin.cc/Loon/Hijacking.list |
 | Hikvision | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Hikvision.list |
-| Himalaya | blackmatrix7 | 17 | https://rule.tanin.cc/Loon/Himalaya.list |
+| Himalaya | blackmatrix7 | 18 | https://rule.tanin.cc/Loon/Himalaya.list |
 | Hinet | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Hinet.list |
 | HinetEca | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/HinetEca.list |
 | Hisense | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Hisense.list |
@@ -527,7 +527,7 @@
 | Hulu | blackmatrix7 + MetaCubeX + v2fly | 58 | https://rule.tanin.cc/Loon/Hulu.list |
 | HuluJP | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/HuluJP.list |
 | HuluUSA | blackmatrix7 | 52 | https://rule.tanin.cc/Loon/HuluUSA.list |
-| HunanTV | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/HunanTV.list |
+| HunanTV | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/HunanTV.list |
 | Huobi | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Huobi.list |
 | Hupu | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Hupu.list |
 | Hupun | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Hupun.list |
@@ -555,7 +555,7 @@
 | Intuit | MetaCubeX + v2fly | 35 | https://rule.tanin.cc/Loon/Intuit.list |
 | IPTVMainland | blackmatrix7 | 2297 | https://rule.tanin.cc/Loon/IPTVMainland.list |
 | IPTVOther | blackmatrix7 | 515 | https://rule.tanin.cc/Loon/IPTVOther.list |
-| iQIYI | blackmatrix7 + MetaCubeX + v2fly | 56 | https://rule.tanin.cc/Loon/iQIYI.list |
+| iQIYI | blackmatrix7 + MetaCubeX + v2fly | 62 | https://rule.tanin.cc/Loon/iQIYI.list |
 | iQIYIIntl | blackmatrix7 | 19 | https://rule.tanin.cc/Loon/iQIYIIntl.list |
 | Ishumei | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Ishumei.list |
 | Itiger | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Itiger.list |
@@ -573,7 +573,7 @@
 | JinJiangWenXue | blackmatrix7 | 7 | https://rule.tanin.cc/Loon/JinJiangWenXue.list |
 | Jkf | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Jkf.list |
 | Jlc | MetaCubeX + v2fly | 43 | https://rule.tanin.cc/Loon/Jlc.list |
-| JOOX | blackmatrix7 | 6 | https://rule.tanin.cc/Loon/JOOX.list |
+| JOOX | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/JOOX.list |
 | Jtexpress | MetaCubeX + v2fly | 22 | https://rule.tanin.cc/Loon/Jtexpress.list |
 | JueJin | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/JueJin.list |
 | Jushuitan | MetaCubeX + v2fly | 24 | https://rule.tanin.cc/Loon/Jushuitan.list |
@@ -588,6 +588,7 @@
 | Kinopoisk | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Kinopoisk.list |
 | Kinopub | MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/Kinopub.list |
 | KKBOX | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/KKBOX.list |
+| KKTV | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/KKTV.list |
 | Kodik | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Kodik.list |
 | Konami | MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/Konami.list |
 | Kontur | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Kontur.list |
@@ -619,7 +620,7 @@
 | Likee | MetaCubeX + v2fly | 35 | https://rule.tanin.cc/Loon/Likee.list |
 | Limelight | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Limelight.list |
 | Line | blackmatrix7 + MetaCubeX + v2fly | 36 | https://rule.tanin.cc/Loon/Line.list |
-| LineTV | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/LineTV.list |
+| LineTV | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/LineTV.list |
 | LinkedIn | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/LinkedIn.list |
 | LinuxDO | 自维护 + crt.sh | 54 | https://rule.tanin.cc/Loon/LinuxDO.list |
 | LiTV | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/LiTV.list |
@@ -654,10 +655,11 @@
 | Meta | 自维护 + RIPEstat + aapls + blackmatrix7 | 715 | https://rule.tanin.cc/Loon/Meta.list |
 | Metabrainz | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Metabrainz.list |
 | Metart | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Metart.list |
-| Microsoft | blackmatrix7 + MetaCubeX + v2fly | 767 | https://rule.tanin.cc/Loon/Microsoft.list |
+| Microsoft | blackmatrix7 + MetaCubeX + v2fly | 770 | https://rule.tanin.cc/Loon/Microsoft.list |
 | MicrosoftDev | MetaCubeX + v2fly | 78 | https://rule.tanin.cc/Loon/MicrosoftDev.list |
 | MicrosoftPki | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/MicrosoftPki.list |
 | Midea | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Midea.list |
+| Migu | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/Migu.list |
 | Mihoyo | MetaCubeX + v2fly | 23 | https://rule.tanin.cc/Loon/Mihoyo.list |
 | MihoyoCn | MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Loon/MihoyoCn.list |
 | Mindbox | MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/Mindbox.list |
@@ -685,22 +687,22 @@
 | Mudvod | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Mudvod.list |
 | Muji | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Muji.list |
 | Mxroute | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Mxroute.list |
-| myTVSUPER | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/myTVSUPER.list |
+| myTVSUPER | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/myTVSUPER.list |
 | NaSDDNS | blackmatrix7 | 46 | https://rule.tanin.cc/Loon/NaSDDNS.list |
-| Naver | blackmatrix7 + MetaCubeX + v2fly | 86 | https://rule.tanin.cc/Loon/Naver.list |
+| Naver | blackmatrix7 + MetaCubeX + v2fly | 87 | https://rule.tanin.cc/Loon/Naver.list |
 | NBC | blackmatrix7 | 22 | https://rule.tanin.cc/Loon/NBC.list |
 | Nbcuniversal | MetaCubeX + v2fly | 33 | https://rule.tanin.cc/Loon/Nbcuniversal.list |
 | Netcraze | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Netcraze.list |
 | Netcup | MetaCubeX + v2fly | 24 | https://rule.tanin.cc/Loon/Netcup.list |
 | NetEase | blackmatrix7 + MetaCubeX + v2fly | 154 | https://rule.tanin.cc/Loon/NetEase.list |
-| NetEaseMusic | blackmatrix7 | 28 | https://rule.tanin.cc/Loon/NetEaseMusic.list |
-| Netflix | blackmatrix7 + MetaCubeX + v2fly | 1155 | https://rule.tanin.cc/Loon/Netflix.list |
+| NetEaseMusic | blackmatrix7 | 30 | https://rule.tanin.cc/Loon/NetEaseMusic.list |
+| Netflix | blackmatrix7 + MetaCubeX + v2fly | 1156 | https://rule.tanin.cc/Loon/Netflix.list |
 | Netlify | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Netlify.list |
 | Newscorp | MetaCubeX + v2fly | 152 | https://rule.tanin.cc/Loon/Newscorp.list |
 | Nexon | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Nexon.list |
 | NGAA | blackmatrix7 | 29 | https://rule.tanin.cc/Loon/NGAA.list |
 | Ngrok | MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Ngrok.list |
-| Niconico | blackmatrix7 + MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Niconico.list |
+| Niconico | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/Niconico.list |
 | Nike | blackmatrix7 + MetaCubeX + v2fly | 196 | https://rule.tanin.cc/Loon/Nike.list |
 | Nikke | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Nikke.list |
 | Nikkei | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Nikkei.list |
@@ -741,8 +743,8 @@
 | Overwatch | blackmatrix7 | 7 | https://rule.tanin.cc/Loon/Overwatch.list |
 | Ozon | MetaCubeX + v2fly | 45 | https://rule.tanin.cc/Loon/Ozon.list |
 | Panasonic | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Panasonic.list |
-| ParamountPlus | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/ParamountPlus.list |
-| PayPal | blackmatrix7 + MetaCubeX + v2fly | 247 | https://rule.tanin.cc/Loon/PayPal.list |
+| ParamountPlus | blackmatrix7 | 10 | https://rule.tanin.cc/Loon/ParamountPlus.list |
+| PayPal | blackmatrix7 + MetaCubeX + v2fly | 248 | https://rule.tanin.cc/Loon/PayPal.list |
 | PCCW | blackmatrix7 + MetaCubeX + v2fly | 29 | https://rule.tanin.cc/Loon/PCCW.list |
 | PChome | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/PChome.list |
 | PChomeTW | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/PChomeTW.list |
@@ -763,14 +765,14 @@
 | Polyu | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Polyu.list |
 | Pornhub | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Pornhub.list |
 | PPTV | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/PPTV.list |
-| PrimeVideo | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/PrimeVideo.list |
+| PrimeVideo | blackmatrix7 + MetaCubeX + v2fly | 34 | https://rule.tanin.cc/Loon/PrimeVideo.list |
 | Privacy | blackmatrix7 | 20 | https://rule.tanin.cc/Loon/Privacy.list |
 | Private | MetaCubeX + v2fly | 132 | https://rule.tanin.cc/Loon/Private.list |
 | PrivateTracker | blackmatrix7 | 248 | https://rule.tanin.cc/Loon/PrivateTracker.list |
 | Progress | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Progress.list |
 | Protonmail | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Protonmail.list |
-| Proxy | blackmatrix7 + MetaCubeX | 26699 | https://rule.tanin.cc/Loon/Proxy.list |
-| ProxyLite | blackmatrix7 | 998 | https://rule.tanin.cc/Loon/ProxyLite.list |
+| Proxy | blackmatrix7 + MetaCubeX | 26707 | https://rule.tanin.cc/Loon/Proxy.list |
+| ProxyLite | blackmatrix7 | 1004 | https://rule.tanin.cc/Loon/ProxyLite.list |
 | Python | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Python.list |
 | Qcloud | MetaCubeX + v2fly | 287 | https://rule.tanin.cc/Loon/Qcloud.list |
 | Qianxin | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Qianxin.list |
@@ -849,10 +851,11 @@
 | Sony | blackmatrix7 + MetaCubeX + v2fly | 128 | https://rule.tanin.cc/Loon/Sony.list |
 | Sonypictures | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/Sonypictures.list |
 | SouFang | blackmatrix7 | 10 | https://rule.tanin.cc/Loon/SouFang.list |
+| SoundCloud | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/SoundCloud.list |
 | Soundofhope | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Soundofhope.list |
 | Spark | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/Spark.list |
-| SpeedtestIntl | blackmatrix7 + MetaCubeX + v2fly | 24 | https://rule.tanin.cc/Loon/SpeedtestIntl.list |
-| Spotify | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/Spotify.list |
+| SpeedtestIntl | blackmatrix7 + MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Loon/SpeedtestIntl.list |
+| Spotify | blackmatrix7 + MetaCubeX + v2fly | 33 | https://rule.tanin.cc/Loon/Spotify.list |
 | Springer | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Springer.list |
 | Squareup | MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/Squareup.list |
 | Stackexchange | blackmatrix7 + MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Loon/Stackexchange.list |
@@ -876,7 +879,7 @@
 | Synology | blackmatrix7 + MetaCubeX + v2fly | 27 | https://rule.tanin.cc/Loon/Synology.list |
 | SystemOTA | blackmatrix7 | 78 | https://rule.tanin.cc/Loon/SystemOTA.list |
 | Taihe | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Taihe.list |
-| TaiheMusic | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/TaiheMusic.list |
+| TaiheMusic | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/TaiheMusic.list |
 | TaiKang | blackmatrix7 + MetaCubeX + v2fly | 38 | https://rule.tanin.cc/Loon/TaiKang.list |
 | TakeTwo | MetaCubeX + v2fly | 17 | https://rule.tanin.cc/Loon/TakeTwo.list |
 | Talkatone | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Talkatone.list |
@@ -888,7 +891,7 @@
 | Technogym | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Technogym.list |
 | Telegram | blackmatrix7 + MetaCubeX + v2fly | 43 | https://rule.tanin.cc/Loon/Telegram.list |
 | TelegramNL | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/TelegramNL.list |
-| Tencent | blackmatrix7 + MetaCubeX + v2fly | 578 | https://rule.tanin.cc/Loon/Tencent.list |
+| Tencent | blackmatrix7 + MetaCubeX + v2fly | 583 | https://rule.tanin.cc/Loon/Tencent.list |
 | TencentDev | MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Loon/TencentDev.list |
 | TencentGames | MetaCubeX + v2fly | 87 | https://rule.tanin.cc/Loon/TencentGames.list |
 | TencentTme | MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/TencentTme.list |
@@ -905,8 +908,9 @@
 | ThomsonReuters | blackmatrix7 + MetaCubeX + v2fly | 32 | https://rule.tanin.cc/Loon/ThomsonReuters.list |
 | TianWeiChengXin | blackmatrix7 | 23 | https://rule.tanin.cc/Loon/TianWeiChengXin.list |
 | TianYaForum | blackmatrix7 | 13 | https://rule.tanin.cc/Loon/TianYaForum.list |
+| TIDAL | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/TIDAL.list |
 | TigerFintech | blackmatrix7 | 19 | https://rule.tanin.cc/Loon/TigerFintech.list |
-| TikTok | blackmatrix7 + MetaCubeX + v2fly | 60 | https://rule.tanin.cc/Loon/TikTok.list |
+| TikTok | blackmatrix7 + MetaCubeX + v2fly | 61 | https://rule.tanin.cc/Loon/TikTok.list |
 | Tilda | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Tilda.list |
 | Timeweb | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Timeweb.list |
 | TldOpennic | MetaCubeX + v2fly | 28 | https://rule.tanin.cc/Loon/TldOpennic.list |
@@ -918,8 +922,8 @@
 | Transtelecom | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Transtelecom.list |
 | Trustasia | MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Trustasia.list |
 | Tutanota | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Tutanota.list |
-| TVB | blackmatrix7 + MetaCubeX + v2fly | 22 | https://rule.tanin.cc/Loon/TVB.list |
-| TVer | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/TVer.list |
+| TVB | blackmatrix7 + MetaCubeX + v2fly | 24 | https://rule.tanin.cc/Loon/TVB.list |
+| TVer | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/TVer.list |
 | Twitch | blackmatrix7 + MetaCubeX + v2fly | 49 | https://rule.tanin.cc/Loon/Twitch.list |
 | Twitter | blackmatrix7 + MetaCubeX + v2fly | 34 | https://rule.tanin.cc/Loon/Twitter.list |
 | UBI | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/UBI.list |
@@ -929,13 +933,13 @@
 | UC | blackmatrix7 + MetaCubeX + v2fly | 40 | https://rule.tanin.cc/Loon/UC.list |
 | UCloud | blackmatrix7 + MetaCubeX + v2fly | 59 | https://rule.tanin.cc/Loon/UCloud.list |
 | Ucoz | MetaCubeX + v2fly | 37 | https://rule.tanin.cc/Loon/Ucoz.list |
-| UKMedia | blackmatrix7 | 30 | https://rule.tanin.cc/Loon/UKMedia.list |
+| UKMedia | blackmatrix7 | 33 | https://rule.tanin.cc/Loon/UKMedia.list |
 | Umeng | MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Umeng.list |
 | UnionPay | blackmatrix7 + MetaCubeX + v2fly | 17 | https://rule.tanin.cc/Loon/UnionPay.list |
 | Unity | blackmatrix7 + MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Unity.list |
 | Upai | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Upai.list |
 | UPYun | blackmatrix7 | 16 | https://rule.tanin.cc/Loon/UPYun.list |
-| USMedia | blackmatrix7 | 97 | https://rule.tanin.cc/Loon/USMedia.list |
+| USMedia | blackmatrix7 | 98 | https://rule.tanin.cc/Loon/USMedia.list |
 | UuChat | MetaCubeX + v2fly | 22 | https://rule.tanin.cc/Loon/UuChat.list |
 | Vanish | MetaCubeX + v2fly | 47 | https://rule.tanin.cc/Loon/Vanish.list |
 | Vatsim | MetaCubeX + v2fly | 25 | https://rule.tanin.cc/Loon/Vatsim.list |
@@ -951,7 +955,7 @@
 | VISA | blackmatrix7 + MetaCubeX + v2fly | 160 | https://rule.tanin.cc/Loon/VISA.list |
 | Visualarts | MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/Visualarts.list |
 | Viu | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Viu.list |
-| ViuTV | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/ViuTV.list |
+| ViuTV | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/ViuTV.list |
 | Vivo | blackmatrix7 + MetaCubeX + v2fly | 17 | https://rule.tanin.cc/Loon/Vivo.list |
 | Vixengroup | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Vixengroup.list |
 | VK | blackmatrix7 + MetaCubeX + v2fly | 38 | https://rule.tanin.cc/Loon/VK.list |
@@ -976,10 +980,10 @@
 | Wbgames | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Wbgames.list |
 | Weathercn | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Weathercn.list |
 | Webex | MetaCubeX + v2fly | 16 | https://rule.tanin.cc/Loon/Webex.list |
-| WeChat | blackmatrix7 | 31 | https://rule.tanin.cc/Loon/WeChat.list |
+| WeChat | blackmatrix7 | 33 | https://rule.tanin.cc/Loon/WeChat.list |
 | Wenshushu | MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/Wenshushu.list |
 | Westerndigital | blackmatrix7 + MetaCubeX + v2fly | 23 | https://rule.tanin.cc/Loon/Westerndigital.list |
-| WeTV | blackmatrix7 | 7 | https://rule.tanin.cc/Loon/WeTV.list |
+| WeTV | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/WeTV.list |
 | WhatsApp | blackmatrix7 + MetaCubeX + v2fly | 26 | https://rule.tanin.cc/Loon/WhatsApp.list |
 | Wholefoodsmarket | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Wholefoodsmarket.list |
 | WiFiMaster | blackmatrix7 | 62 | https://rule.tanin.cc/Loon/WiFiMaster.list |
@@ -1003,6 +1007,7 @@
 | Xbox | blackmatrix7 + MetaCubeX + v2fly | 49 | https://rule.tanin.cc/Loon/Xbox.list |
 | Xd | MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/Xd.list |
 | Xhamster | MetaCubeX + v2fly | 18 | https://rule.tanin.cc/Loon/Xhamster.list |
+| XiamiMusic | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/XiamiMusic.list |
 | XianYu | blackmatrix7 | 16 | https://rule.tanin.cc/Loon/XianYu.list |
 | XiaoGouKeJi | blackmatrix7 | 17 | https://rule.tanin.cc/Loon/XiaoGouKeJi.list |
 | Xiaoheihe | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Xiaoheihe.list |
@@ -1027,11 +1032,12 @@
 | Yokaverse | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Yokaverse.list |
 | Yomiuri | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Yomiuri.list |
 | Yostar | MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Yostar.list |
-| Youku | blackmatrix7 + MetaCubeX + v2fly | 39 | https://rule.tanin.cc/Loon/Youku.list |
+| Youku | blackmatrix7 + MetaCubeX + v2fly | 41 | https://rule.tanin.cc/Loon/Youku.list |
 | YouMengChuangXiang | blackmatrix7 | 21 | https://rule.tanin.cc/Loon/YouMengChuangXiang.list |
 | Youporn | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Youporn.list |
 | Youquan | MetaCubeX + v2fly | 10 | https://rule.tanin.cc/Loon/Youquan.list |
-| YouTube | blackmatrix7 + MetaCubeX + v2fly | 184 | https://rule.tanin.cc/Loon/YouTube.list |
+| YouTube | blackmatrix7 + MetaCubeX + v2fly | 191 | https://rule.tanin.cc/Loon/YouTube.list |
+| YouTubeMusic | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/YouTubeMusic.list |
 | YouZan | blackmatrix7 + MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/YouZan.list |
 | YtoExpress | MetaCubeX + v2fly | 43 | https://rule.tanin.cc/Loon/YtoExpress.list |
 | Yuanbei | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Yuanbei.list |
@@ -1049,7 +1055,7 @@
 | Zhangtao | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Zhangtao.list |
 | ZhangYue | blackmatrix7 | 26 | https://rule.tanin.cc/Loon/ZhangYue.list |
 | Zhihu | blackmatrix7 + MetaCubeX + v2fly | 9 | https://rule.tanin.cc/Loon/Zhihu.list |
-| ZhihuAds | blackmatrix7 | 5 | https://rule.tanin.cc/Loon/ZhihuAds.list |
+| ZhihuAds | blackmatrix7 | 6 | https://rule.tanin.cc/Loon/ZhihuAds.list |
 | Zhimeishe | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Zhimeishe.list |
 | ZhiYinManKe | blackmatrix7 | 17 | https://rule.tanin.cc/Loon/ZhiYinManKe.list |
 | ZhiYunZhong | blackmatrix7 | 8 | https://rule.tanin.cc/Loon/ZhiYunZhong.list |

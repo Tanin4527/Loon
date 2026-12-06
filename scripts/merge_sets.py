@@ -58,9 +58,9 @@ LOON_DIR = ROOT
 CLASH_DIR = ROOT
 
 KEEP_KINDS = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
-              "IP-CIDR", "IP-CIDR6", "IP-ASN"}
+              "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT"}
 KIND_ORDER = ["DOMAIN-SUFFIX", "DOMAIN", "DOMAIN-KEYWORD",
-              "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"]
+              "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT", "GEOIP"]
 
 # Per-set source map. bm7 = blackmatrix7 category names (Loon side),
 # metax = MetaCubeX geosite names, v2fly = domain-list-community names,
@@ -131,7 +131,10 @@ def parse_classical(text):
         if kind not in KEEP_KINDS or len(parts) < 2:
             continue
         val = parts[1]
-        if kind in ("IP-CIDR", "IP-CIDR6"):
+        if kind == "USER-AGENT":
+            # UA patterns are case-sensitive globs (*AppName*); keep raw.
+            val = val.strip()
+        elif kind in ("IP-CIDR", "IP-CIDR6"):
             try:
                 val = str(ipaddress.ip_network(val, strict=False))
             except ValueError:
@@ -433,7 +436,17 @@ def build_set(name, spec, today):
         return None, f"count dropped {prev} -> {post}, keeping previous", stats
 
     src_desc = " + ".join(SOURCE_LABEL[f] for f in stats["sources"])
-    lines = [f"{k},{v}" for k, v in sorted_entries(merged)]
+    entries_sorted = sorted_entries(merged)
+    lines = [f"{k},{v}" for k, v in entries_sorted]
+    # kelee-style Loon rendering (老沫 2026-12-06 定: Loon 侧跟 kelee 思路):
+    # Loon/Surge understand USER-AGENT and ,no-resolve on IP rules, so the
+    # .list keeps both; mihomo classical rejects USER-AGENT, so the .yaml
+    # drops UA lines and the bare IP forms (its DNS handling differs).
+    loon_lines = [f"{k},{v},no-resolve" if k in ("IP-CIDR", "IP-CIDR6", "IP-ASN")
+                  else f"{k},{v}" for k, v in entries_sorted]
+    clash_lines = [l for (k, v), l in zip(entries_sorted, lines)
+                   if k != "USER-AGENT"]
+    stats["post"] = len(clash_lines) if FORMAT == "clash" else len(loon_lines)
     header = (
         f"# =========================================================================\n"
         f"# Rule Name: {name} (merged set)\n"
@@ -445,11 +458,11 @@ def build_set(name, spec, today):
         f"# Version: {today}\n"
         f"# =========================================================================\n"
     )
-    list_text = header + "\n".join(lines) + "\n"
+    list_text = header + "\n".join(loon_lines) + "\n"
     yaml_text = (f"# {name} (Clash / mihomo rule-provider, behavior: classical)\n"
                  f"# Merged from: {src_desc}; same entries as Loon/{name}.list.\n"
                  f"# Version: {today}\n"
-                 "payload:\n" + "\n".join(f"  - {l}" for l in lines) + "\n")
+                 "payload:\n" + "\n".join(f"  - {l}" for l in clash_lines) + "\n")
     changed = False
     if FORMAT in ("loon", "both"):
         changed |= write_if_changed(LOON_DIR / f"{name}.list", list_text)
