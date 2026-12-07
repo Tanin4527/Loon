@@ -623,7 +623,7 @@
 | Line | blackmatrix7 + MetaCubeX + v2fly | 36 | https://rule.tanin.cc/Loon/Line.lsr |
 | LineTV | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/LineTV.lsr |
 | LinkedIn | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/LinkedIn.lsr |
-| LinuxDO | 自维护 + crt.sh | 54 | https://rule.tanin.cc/Loon/LinuxDO.lsr |
+| LinuxDO | 自维护 + crt.sh | 53 | https://rule.tanin.cc/Loon/LinuxDO.lsr |
 | LiTV | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/LiTV.lsr |
 | Lizhi | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Lizhi.lsr |
 | Logitech | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Logitech.lsr |
