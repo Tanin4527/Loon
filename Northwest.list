@@ -12,3 +12,5 @@
 
 # === Northwest Registered Agent 官网 ===
 DOMAIN-SUFFIX,northwestregisteredagent.com
+# === 背后平台 Corporate Tools (账户门户前端/客服/流程同域名) ===
+DOMAIN-SUFFIX,corporatetools.com
