@@ -354,7 +354,7 @@
 | Dingdatech | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Dingdatech.lsr |
 | DingTalk | blackmatrix7 + MetaCubeX + v2fly | 14 | https://rule.tanin.cc/Loon/DingTalk.lsr |
 | DingXiangYuan | blackmatrix7 | 16 | https://rule.tanin.cc/Loon/DingXiangYuan.lsr |
-| Direct | blackmatrix7 + MetaCubeX | 5664 | https://rule.tanin.cc/Loon/Direct.lsr |
+| Direct | blackmatrix7 + MetaCubeX | 5698 | https://rule.tanin.cc/Loon/Direct.lsr |
 | Discord | blackmatrix7 + MetaCubeX + v2fly | 29 | https://rule.tanin.cc/Loon/Discord.lsr |
 | DiscoveryPlus | blackmatrix7 + MetaCubeX + v2fly | 17 | https://rule.tanin.cc/Loon/DiscoveryPlus.lsr |
 | Disney | blackmatrix7 + MetaCubeX + v2fly | 235 | https://rule.tanin.cc/Loon/Disney.lsr |
