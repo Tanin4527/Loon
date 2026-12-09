@@ -1,0 +1,14 @@
+# =========================================================================
+# Rule Name: Northwest Registered Agent
+# Author: Tanin4527
+# Target App: Loon / Surge / Quantumult X compatible (ruleset, no policy)
+# Purpose: Northwest Registered Agent 官网分流。本文件不带策略,
+#          由引用方指定 policy (须为美国节点/策略组)。
+# Usage (Loon):
+#   [Remote Rule]
+#   https://rule.tanin.cc/Loon/Northwest.list, policy=<美国策略组>, tag=Northwest, enabled=true
+# Version: 2026-12-09 (manual, static)
+# =========================================================================
+
+# === Northwest Registered Agent 官网 ===
+DOMAIN-SUFFIX,northwestregisteredagent.com

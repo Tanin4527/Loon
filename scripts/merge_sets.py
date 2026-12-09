@@ -484,6 +484,7 @@ CORE_SETS = {
     "GiffgaffWiFiCalling": "自维护 (O2 ePDG, 静态)",
     "LAN_SPLITTER": "自维护 (内网保留段, 静态)",
     "REGION_SPLITTER": "自维护 (GEOIP,CN 收口, 静态)",
+    "Northwest": "自维护 (Northwest 官网, 静态)",
 }
 
 
