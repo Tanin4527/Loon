@@ -9,7 +9,7 @@
 # Usage (Loon):
 #   [Remote Rule]
 #   https://raw.githubusercontent.com/Tanin4527/Loon/main/Loon/Meta.list, policy=<你的策略组>, tag=Meta, enabled=true
-# Version: 2026-12-02 (auto)
+# Version: 2026-12-14 (auto)
 # =========================================================================
 
 # === Meta / 公司主域 ===
@@ -708,7 +708,6 @@ IP-CIDR,204.15.20.0/22,no-resolve
 IP-CIDR6,2620:0:1c00::/40,no-resolve
 IP-CIDR6,2a03:2880::/32,no-resolve
 IP-CIDR6,2a03:2887:ff00::/48,no-resolve
-IP-CIDR6,2a03:2887:ff03::/48,no-resolve
 IP-CIDR6,2a03:2887:ff04::/46,no-resolve
 IP-CIDR6,2a03:2887:ff09::/48,no-resolve
 IP-CIDR6,2a03:2887:ff0a::/48,no-resolve
@@ -730,7 +729,9 @@ IP-CIDR6,2a03:2887:ff44::/47,no-resolve
 IP-CIDR6,2a03:2887:ff48::/46,no-resolve
 IP-CIDR6,2a03:2887:ff4d::/48,no-resolve
 IP-CIDR6,2a03:2887:ff4e::/47,no-resolve
-IP-CIDR6,2a03:2887:ff50::/45,no-resolve
+IP-CIDR6,2a03:2887:ff51::/48,no-resolve
+IP-CIDR6,2a03:2887:ff52::/47,no-resolve
+IP-CIDR6,2a03:2887:ff54::/46,no-resolve
 IP-CIDR6,2a03:2887:ff58::/47,no-resolve
 IP-CIDR6,2a03:2887:ff5a::/48,no-resolve
 IP-CIDR6,2a03:2887:ff5f::/48,no-resolve
@@ -745,5 +746,6 @@ IP-CIDR6,2c0f:ef78:3::/48,no-resolve
 IP-CIDR6,2c0f:ef78:5::/48,no-resolve
 IP-CIDR6,2c0f:ef78:9::/48,no-resolve
 IP-CIDR6,2c0f:ef78:c::/47,no-resolve
+IP-CIDR6,2c0f:ef78:e::/48,no-resolve
 IP-CIDR6,2c0f:ef78:10::/47,no-resolve
 IP-CIDR6,2c0f:ef78:12::/48,no-resolve
