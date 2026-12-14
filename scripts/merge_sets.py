@@ -541,7 +541,8 @@ CORE_SETS = {
     "Manus": "自维护 + viewer12",
     "GiffgaffWiFiCalling": "自维护 (O2 ePDG, 静态)",
     "Northwest": "自维护 (Northwest 官网, 静态)",
-    "Opusetta": "自维护 (Opusetta 体检+Claude 边缘域名, 静态)",
+    "Opusetta": "自维护 (Opusetta 出口体检, 静态)",
+    "ClaudeTelemetry": "自维护 (Claude 遥测/MCP 边缘域名, 静态)",
 }
 
 

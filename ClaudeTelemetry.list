@@ -1,0 +1,32 @@
+# =========================================================================
+# Rule Name: ClaudeTelemetry
+# Author: Tanin4527
+# Target App: Loon / Surge / Quantumult X compatible (ruleset, no policy)
+# Purpose: Claude (Anthropic) 的遥测/MCP 边缘域名 (18 条), 不在 kelee
+#          AI 集内的那批; Claude 核心域名在 AI 集里, 不在此集。配合
+#          Opusetta 体检集同指 Opusetta 策略组, 防地区信号泄漏。
+#          本集手工维护 (静态), 由引用方指定 policy (Opusetta 组)。
+# Usage (Loon):
+#   [Remote Rule]
+#   https://rule.tanin.cc/Loon/ClaudeTelemetry.list, policy=<Opusetta 策略组>, tag=ClaudeTelemetry, enabled=true
+# Version: 2026-12-14 (manual, static)
+# =========================================================================
+
+DOMAIN-SUFFIX,anthropic.ai
+DOMAIN-SUFFIX,anthropic.dev
+DOMAIN-SUFFIX,claude.design
+DOMAIN-SUFFIX,claudestudio.ai
+DOMAIN-SUFFIX,claude.fedstart.com
+DOMAIN-SUFFIX,claude.findahelpline.com
+DOMAIN-SUFFIX,gmailmcp.googleapis.com
+DOMAIN-SUFFIX,drivemcp.googleapis.com
+DOMAIN-SUFFIX,calendarmcp.googleapis.com
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+DOMAIN-SUFFIX,r.stripe.com
+DOMAIN-SUFFIX,siftscience.com
+DOMAIN-SUFFIX,api.segment.io
+DOMAIN-SUFFIX,fcmtoken.googleapis.com
+DOMAIN-SUFFIX,firebaselogging.googleapis.com
+DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+DOMAIN-SUFFIX,app-measurement.com

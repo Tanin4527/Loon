@@ -305,6 +305,7 @@
 | Citic | MetaCubeX + v2fly | 17 | https://rule.tanin.cc/Loon/Citic.lsr |
 | CKJR | blackmatrix7 | 13 | https://rule.tanin.cc/Loon/CKJR.lsr |
 | Clarivate | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Clarivate.lsr |
+| ClaudeTelemetry | 自维护 (Claude 遥测/MCP 边缘域名, 静态) | 18 | https://rule.tanin.cc/Loon/ClaudeTelemetry.lsr |
 | Cloudflare | blackmatrix7 + MetaCubeX + v2fly | 98 | https://rule.tanin.cc/Loon/Cloudflare.lsr |
 | Cloudflarecn | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/Cloudflarecn.lsr |
 | Clubhouse | blackmatrix7 + MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Clubhouse.lsr |
@@ -733,7 +734,7 @@
 | Openx | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Openx.lsr |
 | Opera | blackmatrix7 | 22 | https://rule.tanin.cc/Loon/Opera.lsr |
 | OPPO | blackmatrix7 + MetaCubeX + v2fly | 72 | https://rule.tanin.cc/Loon/OPPO.lsr |
-| Opusetta | 自维护 (Opusetta 体检+Claude 边缘域名, 静态) | 24 | https://rule.tanin.cc/Loon/Opusetta.lsr |
+| Opusetta | 自维护 (Opusetta 出口体检, 静态) | 6 | https://rule.tanin.cc/Loon/Opusetta.lsr |
 | Oracle | blackmatrix7 + MetaCubeX + v2fly | 27 | https://rule.tanin.cc/Loon/Oracle.lsr |
 | Oreilly | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Oreilly.lsr |
 | Origin | blackmatrix7 + MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Origin.lsr |

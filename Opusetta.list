@@ -2,40 +2,18 @@
 # Rule Name: Opusetta
 # Author: Tanin4527
 # Target App: Loon / Surge / Quantumult X compatible (ruleset, no policy)
-# Purpose: Opusetta 出口体检域名 (6 条) + Claude 遥测/MCP 边缘域名 (18 条,
-#          不在 kelee AI 集内的那批)。两批同指 Opusetta 策略组, 保证
-#          体检看到的出口与 Claude 实际出口一致。本集手工维护 (静态),
-#          由引用方指定 policy (Opusetta 组, 默认专线自动)。
+# Purpose: Opusetta 出口体检域名 (6 条)。与 ClaudeTelemetry 集同指
+#          Opusetta 策略组, 保证体检看到的出口与 Claude 实际出口一致。
+#          本集手工维护 (静态), 由引用方指定 policy (Opusetta 组)。
 # Usage (Loon):
 #   [Remote Rule]
 #   https://rule.tanin.cc/Loon/Opusetta.list, policy=<Opusetta 策略组>, tag=Opusetta, enabled=true
 # Version: 2026-12-14 (manual, static)
 # =========================================================================
 
-# === Opusetta 出口体检 ===
 DOMAIN-SUFFIX,ipwho.is
 DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,ippure.com
 DOMAIN-SUFFIX,net.coffee
 DOMAIN,www.cloudflare.com
 IP-CIDR,1.1.1.1/32,no-resolve
-
-# === Claude 遥测/MCP 边缘域名 ===
-DOMAIN-SUFFIX,anthropic.ai
-DOMAIN-SUFFIX,anthropic.dev
-DOMAIN-SUFFIX,claude.design
-DOMAIN-SUFFIX,claudestudio.ai
-DOMAIN-SUFFIX,claude.fedstart.com
-DOMAIN-SUFFIX,claude.findahelpline.com
-DOMAIN-SUFFIX,gmailmcp.googleapis.com
-DOMAIN-SUFFIX,drivemcp.googleapis.com
-DOMAIN-SUFFIX,calendarmcp.googleapis.com
-DOMAIN-SUFFIX,datadoghq.com
-DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
-DOMAIN-SUFFIX,r.stripe.com
-DOMAIN-SUFFIX,siftscience.com
-DOMAIN-SUFFIX,api.segment.io
-DOMAIN-SUFFIX,fcmtoken.googleapis.com
-DOMAIN-SUFFIX,firebaselogging.googleapis.com
-DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
-DOMAIN-SUFFIX,app-measurement.com
