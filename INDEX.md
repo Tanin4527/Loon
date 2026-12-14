@@ -622,7 +622,7 @@
 | Line | blackmatrix7 + MetaCubeX + v2fly | 36 | https://rule.tanin.cc/Loon/Line.lsr |
 | LineTV | blackmatrix7 | 9 | https://rule.tanin.cc/Loon/LineTV.lsr |
 | LinkedIn | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/LinkedIn.lsr |
-| LinuxDO | 自维护 + crt.sh | 54 | https://rule.tanin.cc/Loon/LinuxDO.lsr |
+| LinuxDO | 自维护 + crt.sh | 53 | https://rule.tanin.cc/Loon/LinuxDO.lsr |
 | LiTV | blackmatrix7 + MetaCubeX + v2fly | 12 | https://rule.tanin.cc/Loon/LiTV.lsr |
 | Lizhi | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Lizhi.lsr |
 | Logitech | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Logitech.lsr |
@@ -652,7 +652,7 @@
 | MeiTu | blackmatrix7 + MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/MeiTu.lsr |
 | MeiTuan | blackmatrix7 + MetaCubeX + v2fly | 19 | https://rule.tanin.cc/Loon/MeiTuan.lsr |
 | MeiZu | blackmatrix7 + MetaCubeX + v2fly | 15 | https://rule.tanin.cc/Loon/MeiZu.lsr |
-| Meta | 自维护 + RIPEstat + aapls + blackmatrix7 | 717 | https://rule.tanin.cc/Loon/Meta.lsr |
+| Meta | 自维护 + RIPEstat + aapls + blackmatrix7 | 715 | https://rule.tanin.cc/Loon/Meta.lsr |
 | Metabrainz | MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Metabrainz.lsr |
 | Metart | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Metart.lsr |
 | Microsoft | blackmatrix7 + MetaCubeX + v2fly | 770 | https://rule.tanin.cc/Loon/Microsoft.lsr |
@@ -711,7 +711,7 @@
 | Nixos | MetaCubeX + v2fly | 13 | https://rule.tanin.cc/Loon/Nixos.lsr |
 | Nodeseek | MetaCubeX + v2fly | 7 | https://rule.tanin.cc/Loon/Nodeseek.lsr |
 | Noip | MetaCubeX + v2fly | 83 | https://rule.tanin.cc/Loon/Noip.lsr |
-| Northwest | 自维护 (Northwest 官网, 静态) | 2 | https://rule.tanin.cc/Loon/Northwest.lsr |
+| Northwest | 自维护 (Northwest 官网, 静态) | 1 | https://rule.tanin.cc/Loon/Northwest.lsr |
 | Notion | blackmatrix7 + MetaCubeX + v2fly | 8 | https://rule.tanin.cc/Loon/Notion.lsr |
 | Now | MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Now.lsr |
 | NTPService | blackmatrix7 | 82 | https://rule.tanin.cc/Loon/NTPService.lsr |
@@ -733,6 +733,7 @@
 | Openx | MetaCubeX + v2fly | 5 | https://rule.tanin.cc/Loon/Openx.lsr |
 | Opera | blackmatrix7 | 22 | https://rule.tanin.cc/Loon/Opera.lsr |
 | OPPO | blackmatrix7 + MetaCubeX + v2fly | 72 | https://rule.tanin.cc/Loon/OPPO.lsr |
+| Opusetta | 自维护 (Opusetta 体检+Claude 边缘域名, 静态) | 24 | https://rule.tanin.cc/Loon/Opusetta.lsr |
 | Oracle | blackmatrix7 + MetaCubeX + v2fly | 27 | https://rule.tanin.cc/Loon/Oracle.lsr |
 | Oreilly | blackmatrix7 + MetaCubeX + v2fly | 6 | https://rule.tanin.cc/Loon/Oreilly.lsr |
 | Origin | blackmatrix7 + MetaCubeX + v2fly | 11 | https://rule.tanin.cc/Loon/Origin.lsr |
